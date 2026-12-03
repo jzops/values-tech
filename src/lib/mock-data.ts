@@ -811,11 +811,11 @@ const receipts1: Stance[] = [
   // Khosla Ventures (ID 6)
   { id: '281', entity_type: 'vc', entity_id: '6', topic: 'ai_ethics', position: 'mixed', summary: 'Vinod Khosla vocally opposed California\'s SB 1047 AI safety bill, calling its author Senator Scott Wiener "clueless" about AI dangers and "not qualified to have an opinion" on AI regulation. He argued AI safety is a national security matter that should not be regulated at state level, and that restricting AI development would weaken U.S. competitiveness against China. While acknowledging AI risks ("we could have sentient AI try and kill humanity"), he prioritizes development speed over precautionary regulation.', source_url: 'https://techcrunch.com/2024/10/28/vinod-khosla-calls-sb-1047-author-clueless-and-not-qualified-to-regulate-the-real-dangers-of-ai/', source_type: 'news', stance_date: '2024-10-28', verified: true, quote: { text: 'He\'s clueless about the real dangers, which are national security issues', speaker: 'Vinod Khosla, referring to Senator Scott Wiener' } },
 
-  // Accel (ID 9)
-  { id: '282', entity_type: 'vc', entity_id: '9', topic: 'palestine', position: 'opposed', summary: 'Early Facebook investor. Accel Israel office. Portfolio includes Israeli defense-adjacent companies. Silent on Gaza.', source_url: 'https://www.accel.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
+  // Accel (ID 3)
+  { id: '282', entity_type: 'vc', entity_id: '3', topic: 'palestine', position: 'opposed', summary: 'Early Facebook investor. Accel Israel office. Portfolio includes Israeli defense-adjacent companies. Silent on Gaza.', source_url: 'https://www.accel.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
 
-  // General Catalyst (ID 11)
-  { id: '283', entity_type: 'vc', entity_id: '11', topic: 'layoffs', position: 'mixed', summary: 'Pushed portfolio companies to cut costs in 2022-2023. But provides support for laid-off founders and employees.', source_url: 'https://www.generalcatalyst.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
+  // General Catalyst (ID 9)
+  { id: '283', entity_type: 'vc', entity_id: '9', topic: 'layoffs', position: 'mixed', summary: 'Pushed portfolio companies to cut costs in 2022-2023. But provides support for laid-off founders and employees.', source_url: 'https://www.generalcatalyst.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
 
   // Bessemer Venture Partners (ID 13)
   { id: '284', entity_type: 'vc', entity_id: '13', topic: 'palestine', position: 'mixed', summary: 'Bessemer Israel office. Invested in Israeli companies. Published anti-portfolio acknowledging missed investments without political stance.', source_url: 'https://www.bvp.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
@@ -876,9 +876,9 @@ const receipts1: Stance[] = [
   // ========== STRIPE ADDITIONAL STANCES (ID 26) ==========
   { id: '313', entity_type: 'company', entity_id: '26', topic: 'politics', position: 'mixed', summary: 'Patrick Collison apolitical publicly. Stripe Atlas helps global entrepreneurs. But processes payments for controversial platforms.', source_url: 'https://stripe.com/atlas', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
 
-  // ========== CLOUDFLARE STANCES (ID 37) ==========
-  { id: '314', entity_type: 'company', entity_id: '37', topic: 'free_speech', position: 'mixed', summary: 'Dropped 8chan, Kiwi Farms after pressure. CEO Matthew Prince "uncomfortable" being content police. Inconsistent content moderation.', source_url: 'https://blog.cloudflare.com/why-we-terminated-daily-stormer/', source_type: 'company_website', stance_date: '2017-08-16', verified: true },
-  { id: '315', entity_type: 'company', entity_id: '37', topic: 'palestine', position: 'mixed', summary: 'Provides services to Israeli sites. Also to Palestinian NGOs. Infrastructure-level neutrality stance.', source_url: 'https://www.cloudflare.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
+  // ========== CLOUDFLARE STANCES (ID 48) ==========
+  { id: '314', entity_type: 'company', entity_id: '48', topic: 'free_speech', position: 'mixed', summary: 'Dropped 8chan, Kiwi Farms after pressure. CEO Matthew Prince "uncomfortable" being content police. Inconsistent content moderation.', source_url: 'https://blog.cloudflare.com/why-we-terminated-daily-stormer/', source_type: 'company_website', stance_date: '2017-08-16', verified: true },
+  { id: '315', entity_type: 'company', entity_id: '48', topic: 'palestine', position: 'mixed', summary: 'Provides services to Israeli sites. Also to Palestinian NGOs. Infrastructure-level neutrality stance.', source_url: 'https://www.cloudflare.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
 
   // ========== ADDITIONAL CONTROVERSIAL FIGURES ==========
 
@@ -1001,8 +1001,8 @@ const receipts1: Stance[] = [
   // CrowdStrike (ID 116)
   { id: '369', entity_type: 'company', entity_id: '116', topic: 'worker_treatment', position: 'opposed', summary: 'Global IT outage July 2024 caused by faulty update. Blamed individual employee. $10B+ damages. CEO George Kurtz deflected responsibility.', source_url: 'https://www.reuters.com/technology/crowdstrike-outage-2024-07-19/', source_type: 'news', stance_date: '2024-07-19', verified: true },
 
-  // Palo Alto Networks (ID 101)
-  { id: '372', entity_type: 'company', entity_id: '101', topic: 'layoffs', position: 'supported', summary: 'No major layoffs. Continued hiring through tech downturn. Security demand remains high.', source_url: 'https://jobs.paloaltonetworks.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
+  // Palo Alto Networks (ID 117)
+  { id: '372', entity_type: 'company', entity_id: '117', topic: 'layoffs', position: 'supported', summary: 'No major layoffs. Continued hiring through tech downturn. Security demand remains high.', source_url: 'https://jobs.paloaltonetworks.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
 
   // Okta (ID 102)
   { id: '373', entity_type: 'company', entity_id: '102', topic: 'layoffs', position: 'opposed', summary: 'Laid off 5% in 2023, another 7% in 2024. Security breaches damaged reputation. Cost cutting mode.', source_url: 'https://www.okta.com/blog/company-update/', source_type: 'company_website', stance_date: '2024-02-01', verified: true },
@@ -1038,18 +1038,18 @@ const receipts1: Stance[] = [
   // Revolut (ID 29)
   { id: '385', entity_type: 'company', entity_id: '29', topic: 'worker_treatment', position: 'opposed', summary: 'Toxic work culture documented. High turnover. CEO Nikolay Storonsky demanding management style. Unpaid work allegations.', source_url: 'https://www.wired.co.uk/article/revolut-workplace-culture', source_type: 'news', stance_date: '2019-03-01', verified: true },
 
-  // Nubank (ID 125)
-  { id: '386', entity_type: 'company', entity_id: '125', topic: 'layoffs', position: 'mixed', summary: 'Small layoffs in 2023 but avoided mass cuts. Brazilian neobank more conservative than US counterparts.', source_url: 'https://nubank.com.br/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
+  // Nubank (ID 33)
+  { id: '386', entity_type: 'company', entity_id: '33', topic: 'layoffs', position: 'mixed', summary: 'Small layoffs in 2023 but avoided mass cuts. Brazilian neobank more conservative than US counterparts.', source_url: 'https://nubank.com.br/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
 
-  // Wise (TransferWise) (ID 126)
-  { id: '387', entity_type: 'company', entity_id: '126', topic: 'worker_treatment', position: 'supported', summary: 'Transparent salary formula. No layoffs despite market conditions. Employee ownership stake. London-based.', source_url: 'https://wise.com/gb/blog/company-culture', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
+  // Wise (ID 37)
+  { id: '387', entity_type: 'company', entity_id: '37', topic: 'worker_treatment', position: 'supported', summary: 'Transparent salary formula. No layoffs despite market conditions. Employee ownership stake. London-based.', source_url: 'https://wise.com/gb/blog/company-culture', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
 
   // Duolingo (ID 127)
   { id: '388', entity_type: 'company', entity_id: '127', topic: 'ai_ethics', position: 'mixed', summary: 'Replaced contract translators with AI. Luis von Ahn defended AI transition. Language workers displaced.', source_url: 'https://blog.duolingo.com/ai-translation/', source_type: 'company_website', stance_date: '2024-01-01', verified: true, actor_person_id: '52' },
   { id: '389', entity_type: 'company', entity_id: '127', topic: 'layoffs', position: 'opposed', summary: 'Laid off 10% of contractors in 2024 as AI takes over content creation.', source_url: 'https://www.bloomberg.com/news/articles/2024-01-duolingo-ai-contractors', source_type: 'news', stance_date: '2024-01-08', verified: true },
 
-  // Coursera (ID 128)
-  { id: '390', entity_type: 'company', entity_id: '128', topic: 'layoffs', position: 'opposed', summary: 'Laid off 10% of workforce in 2023. EdTech company blamed post-pandemic normalization.', source_url: 'https://blog.coursera.org/', source_type: 'company_website', stance_date: '2023-04-01', verified: true },
+  // Coursera (ID 126)
+  { id: '390', entity_type: 'company', entity_id: '126', topic: 'layoffs', position: 'opposed', summary: 'Laid off 10% of workforce in 2023. EdTech company blamed post-pandemic normalization.', source_url: 'https://blog.coursera.org/', source_type: 'company_website', stance_date: '2023-04-01', verified: true },
 
   // Chegg (ID 129)
   { id: '391', entity_type: 'company', entity_id: '129', topic: 'layoffs', position: 'opposed', summary: 'Cut 67% of workforce across multiple rounds as ChatGPT destroyed homework help business. Stock crashed 99% from $95 peak to under $1. CEO blamed AI, stating ChatGPT became "as material" to decline as Google AI Overviews. Net loss of $837M in 2024.', source_url: 'https://www.kron4.com/news/bay-area/chegg-layoffs-company-to-cut-over-300-jobs-ceo-blames-ai/', source_type: 'news', stance_date: '2024-11-01', verified: true },
