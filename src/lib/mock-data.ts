@@ -250,8 +250,8 @@ const receipts1: Stance[] = [
   // More company stances
   { id: '57', entity_type: 'company', entity_id: '81', topic: 'layoffs', position: 'opposed', summary: 'Multiple rounds of layoffs from 2020-2023 as gig economy faced scrutiny.', source_url: 'https://www.uber.com/newsroom', source_type: 'company_website', stance_date: '2023-01-01', verified: true },
   { id: '58', entity_type: 'company', entity_id: '73', topic: 'layoffs', position: 'opposed', summary: 'Laid off hundreds of employees in 2023 after IPO struggles.', source_url: 'https://www.doordash.com/news', source_type: 'company_website', stance_date: '2023-06-01', verified: true },
-  { id: '59', entity_type: 'company', entity_id: '64', topic: 'layoffs', position: 'opposed', summary: 'Laid off 15% of workforce (1,300 employees) in February 2023.', source_url: 'https://blog.zoom.us', source_type: 'company_website', stance_date: '2023-02-07', verified: true },
-  { id: '60', entity_type: 'company', entity_id: '67', topic: 'layoffs', position: 'opposed', summary: 'Laid off 11% of employees in September 2023 (900 people).', source_url: 'https://www.twilio.com/blog', source_type: 'company_website', stance_date: '2023-09-01', verified: true },
+  { id: '59', entity_type: 'company', entity_id: '64', topic: 'layoffs', position: 'opposed', summary: 'Laid off 15% of workforce (1,300 employees) in February 2023. CEO Eric Yuan took 98% pay cut and executive leadership reduced salaries 20%.', source_url: 'https://www.cnbc.com/2023/02/07/zoom-to-lay-off-1300-employees-or-about-15percent-of-its-workforce.html', source_type: 'news', stance_date: '2023-02-07', verified: true },
+  { id: '60', entity_type: 'company', entity_id: '67', topic: 'layoffs', position: 'opposed', summary: 'Laid off 17% of workforce (approximately 1,500 employees) in February 2023, following an 11% cut in September 2022. Total reductions of about 2,350 workers (26% of staff).', source_url: 'https://www.cnbc.com/2023/02/13/twilio-layoffs-1500-employees-17percent-of-workforce.html', source_type: 'news', stance_date: '2023-02-13', verified: true },
 
   // Marc Andreessen stances
   { id: '61', entity_type: 'person', entity_id: '31', topic: 'politics', position: 'opposed', summary: 'Endorsed Trump in 2024. Wrote Techno-Optimist Manifesto.', source_url: 'https://a16z.com/the-techno-optimist-manifesto/', source_type: 'company_website', stance_date: '2024-07-15', verified: true },
@@ -913,7 +913,7 @@ const receipts1: Stance[] = [
   { id: '331', entity_type: 'person', entity_id: '45', topic: 'palestine', position: 'opposed', summary: 'Vocal Israel supporter post-October 7. Targeted pro-Palestinian students and faculty. Doxxing of Harvard students. Aggressive Zionist advocacy.', source_url: 'https://www.nytimes.com/2023/10/12/business/bill-ackman-israel-harvard.html', source_type: 'news', stance_date: '2023-10-12', verified: true },
 
   // Jason Calacanis (Person ID 40)
-  { id: '332', entity_type: 'person', entity_id: '40', topic: 'politics', position: 'opposed', summary: 'All-In podcast host. Trump supporter. Called for deregulation. Close to David Sacks and Chamath. Early Uber investor.', source_url: 'https://www.allinpodcast.co/', source_type: 'news', stance_date: '2024-01-01', verified: true },
+  { id: '332', entity_type: 'person', entity_id: '40', topic: 'politics', position: 'mixed', summary: 'All-In podcast host. Publicly stated "does not support Trump" in June 2024 when co-hosts hosted Trump fundraiser. Maintained friendships with Sacks and Chamath despite political differences. Later made donations to Trump campaign post-election.', source_url: 'https://www.sfexaminer.com/forum/san-francisco-trump-fundraiser-hosts-feel-deserved-heat/article_0f0d8982-2364-11ef-9ca1-578e682f5981.html', source_type: 'news', stance_date: '2024-06-06', verified: true },
   { id: '333', entity_type: 'person', entity_id: '40', topic: 'palestine', position: 'opposed', summary: 'Defended Israeli actions on All-In podcast. Dismissed Palestinian civilian casualties. Pro-Israel advocacy on social media.', source_url: 'https://www.theverge.com/2024/4/23/24138661/all-in-podcast-david-sacks-chamath-israel', source_type: 'news', stance_date: '2024-04-23', verified: true },
 
   // Daniel Ek (Person ID 19) - Spotify
@@ -1049,23 +1049,23 @@ const receipts1: Stance[] = [
   { id: '389', entity_type: 'company', entity_id: '127', topic: 'layoffs', position: 'opposed', summary: 'Laid off 10% of contractors in 2024 as AI takes over content creation.', source_url: 'https://www.bloomberg.com/news/articles/2024-01-duolingo-ai-contractors', source_type: 'news', stance_date: '2024-01-08', verified: true },
 
   // Coursera (ID 126)
-  { id: '390', entity_type: 'company', entity_id: '126', topic: 'layoffs', position: 'opposed', summary: 'Laid off 10% of workforce in 2023. EdTech company blamed post-pandemic normalization.', source_url: 'https://blog.coursera.org/', source_type: 'company_website', stance_date: '2023-04-01', verified: true },
+  { id: '390', entity_type: 'company', entity_id: '126', topic: 'layoffs', position: 'opposed', summary: 'Laid off approximately 185 employees in November 2022 to "slow our rate of spending" amid post-pandemic headwinds and 50% stock decline. WARN filing showed 77 California employees affected.', source_url: 'https://www.classcentral.com/report/coursera-layoffs/', source_type: 'news', stance_date: '2022-11-09', verified: true },
 
-  // Chegg (ID 129)
-  { id: '391', entity_type: 'company', entity_id: '129', topic: 'layoffs', position: 'opposed', summary: 'Cut 67% of workforce across multiple rounds as ChatGPT destroyed homework help business. Stock crashed 99% from $95 peak to under $1. CEO blamed AI, stating ChatGPT became "as material" to decline as Google AI Overviews. Net loss of $837M in 2024.', source_url: 'https://www.kron4.com/news/bay-area/chegg-layoffs-company-to-cut-over-300-jobs-ceo-blames-ai/', source_type: 'news', stance_date: '2024-11-01', verified: true },
-  { id: '392', entity_type: 'company', entity_id: '129', topic: 'ai_ethics', position: 'mixed', summary: 'Business model disrupted by AI. Now trying to pivot to AI tutoring. Academic integrity concerns about platform.', source_url: 'https://www.chegg.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
+  // Chegg (ID 130)
+  { id: '391', entity_type: 'company', entity_id: '130', topic: 'layoffs', position: 'opposed', summary: 'Cut 67% of workforce across multiple rounds as ChatGPT destroyed homework help business. Stock crashed 99% from $95 peak to under $1. CEO blamed AI, stating ChatGPT became "as material" to decline as Google AI Overviews. Net loss of $837M in 2024.', source_url: 'https://www.kron4.com/news/bay-area/chegg-layoffs-company-to-cut-over-300-jobs-ceo-blames-ai/', source_type: 'news', stance_date: '2024-11-01', verified: true },
+  { id: '392', entity_type: 'company', entity_id: '130', topic: 'ai_ethics', position: 'mixed', summary: 'Business model disrupted by AI. Now trying to pivot to AI tutoring. Academic integrity concerns about platform.', source_url: 'https://www.chegg.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
 
   // ========== MORE VC STANCES ==========
 
   // NEA (ID 12)
   { id: '393', entity_type: 'vc', entity_id: '12', topic: 'palestine', position: 'mixed', summary: 'NEA has Israeli portfolio companies. Not vocally political. Traditional VC approach.', source_url: 'https://www.nea.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
 
-  // GV (Google Ventures) (ID 14)
-  { id: '394', entity_type: 'vc', entity_id: '14', topic: 'palestine', position: 'opposed', summary: 'Part of Alphabet. Google Project Nimbus contract. Invested in Israeli tech including defense-adjacent.', source_url: 'https://www.gv.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
-  { id: '395', entity_type: 'vc', entity_id: '14', topic: 'ai_ethics', position: 'mixed', summary: 'Invested in AI startups. Google connection brings Gemini ethics questions. Portfolio includes AI companies with bias concerns.', source_url: 'https://www.gv.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
+  // GV (Google Ventures) (ID 101)
+  { id: '394', entity_type: 'vc', entity_id: '101', topic: 'palestine', position: 'opposed', summary: 'Part of Alphabet. Google Project Nimbus contract. Invested in Israeli tech including defense-adjacent.', source_url: 'https://www.gv.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
+  { id: '395', entity_type: 'vc', entity_id: '101', topic: 'ai_ethics', position: 'mixed', summary: 'Invested in AI startups. Google connection brings Gemini ethics questions. Portfolio includes AI companies with bias concerns.', source_url: 'https://www.gv.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
 
-  // Coatue (ID 16)
-  { id: '396', entity_type: 'vc', entity_id: '16', topic: 'layoffs', position: 'opposed', summary: 'Philippe Laffont pushed portfolio companies to cut costs aggressively in 2022-2023.', source_url: 'https://www.coatue.com/', source_type: 'company_website', stance_date: '2023-01-01', verified: true },
+  // Coatue (ID 22)
+  { id: '396', entity_type: 'vc', entity_id: '22', topic: 'layoffs', position: 'opposed', summary: 'Philippe Laffont pushed portfolio companies to cut costs aggressively in 2022-2023.', source_url: 'https://www.coatue.com/', source_type: 'company_website', stance_date: '2023-01-01', verified: true },
 
   // IVP (ID 17)
   { id: '397', entity_type: 'vc', entity_id: '17', topic: 'palestine', position: 'mixed', summary: 'Traditional VC not vocally political. Some Israeli portfolio companies.', source_url: 'https://www.ivp.com/', source_type: 'company_website', stance_date: '2024-01-01', verified: true },
